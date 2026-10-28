@@ -34,6 +34,7 @@ Then open http://localhost:4000. jekyll-postcss starts a small Node server that 
 | --- | --- | --- |
 | Objects (sculpture, installation) | `_pages/objects/<slug>.md` | `project` |
 | Individual writings / e-lit pieces | `_pages/writings/<slug>.md` | `project` |
+| Books (the author's own books) | `_pages/books/<slug>.md` | `project` |
 | Publication / magazine issue pages | `_pages/writings/<slug>.md` | `exhibit` |
 | Exhibitions | `_pages/exhibitions/<slug>.md` | `exhibit` |
 | CV (about page) | `_data/cv/*.csv` | rendered by `_pages/about.html` |
@@ -54,7 +55,7 @@ Each folder has a `_template.md` describing the front matter.
     sips -s format jpeg -s formatOptions 78 -z 1067 800 cropped-3x4.png --out assets/images/<slug>/<slug>-thumbnail.jpg
     ```
 
-2. Create `_pages/objects/<slug>.md` or `_pages/writings/<slug>.md`:
+2. Create `_pages/objects/<slug>.md`, `_pages/writings/<slug>.md` or `_pages/books/<slug>.md`:
 
     ```yaml
     ---
@@ -74,7 +75,7 @@ Each folder has a `_template.md` describing the front matter.
     Artist statement / description.
     ```
 
-3. The home page shows pages with `show_home: true`, newest `created_at` first, grouped by folder (objects / writings).
+3. The home page shows pages with `show_home: true`, newest `created_at` first, grouped by folder. Sections appear in this order: Books, Editor, Objects, Writings (Editor cards come from `_data/home_editor.csv`).
 
 ## Adding a publication or exhibition
 
