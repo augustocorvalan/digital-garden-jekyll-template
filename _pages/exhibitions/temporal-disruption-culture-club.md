@@ -6,6 +6,26 @@ gallery_location: Baltimore, MD
 gallery_url: https://www.goucherartgalleries.com/exhibitions/temporaldisruptioncultureclub
 show_date: September 3rd – October 23rd, 2026
 images:
+    - /assets/images/temporal-disruption-culture-club/temporal-disruption-culture-club-01.jpg
+    - /assets/images/temporal-disruption-culture-club/temporal-disruption-culture-club-02.jpg
+    - /assets/images/temporal-disruption-culture-club/temporal-disruption-culture-club-03.jpg
+    - /assets/images/temporal-disruption-culture-club/temporal-disruption-culture-club-04.jpg
+    - /assets/images/temporal-disruption-culture-club/temporal-disruption-culture-club-05.jpg
+    - /assets/images/temporal-disruption-culture-club/temporal-disruption-culture-club-06.jpg
+    - /assets/images/temporal-disruption-culture-club/temporal-disruption-culture-club-07.jpg
+    - /assets/images/temporal-disruption-culture-club/temporal-disruption-culture-club-08.jpg
+    - /assets/images/temporal-disruption-culture-club/temporal-disruption-culture-club-09.jpg
+    - /assets/images/temporal-disruption-culture-club/temporal-disruption-culture-club-10.jpg
+    - /assets/images/temporal-disruption-culture-club/temporal-disruption-culture-club-11.jpg
+    - /assets/images/temporal-disruption-culture-club/temporal-disruption-culture-club-12.jpg
+    - /assets/images/temporal-disruption-culture-club/temporal-disruption-culture-club-13.jpg
+    - /assets/images/temporal-disruption-culture-club/temporal-disruption-culture-club-14.jpg
+    - /assets/images/temporal-disruption-culture-club/temporal-disruption-culture-club-15.jpg
+    - /assets/images/temporal-disruption-culture-club/temporal-disruption-culture-club-16.jpg
+    - /assets/images/temporal-disruption-culture-club/temporal-disruption-culture-club-17.jpg
+    - /assets/images/temporal-disruption-culture-club/temporal-disruption-culture-club-18.jpg
+    - /assets/images/temporal-disruption-culture-club/temporal-disruption-culture-club-19.jpg
+    - /assets/images/temporal-disruption-culture-club/temporal-disruption-culture-club-20.jpg
 ---
 
 <hr/>
@@ -22,4 +42,7 @@ Clocks are not neutral; they are political objects that enable and embody the hi
 
 Temporal Disruption Culture Club draws on techniques both ancient and novel to create a playful aesthetic intervention against the ubiquity of hegemonic time. By allowing pasts, presents and futures to overlap and re-relate, this fugitive spacetime asks us to re-draw and re-envision our relationship with time. What types of alternative, felt dimensions can we imagine? Can we create together?
 
+<hr/>
+<h3 class="uppercase">Works</h3>
+<p><a class="internal-link" href="/temporal-disruption-culture-club-book">Temporal Disruption Culture Club (Book)</a></p>
 <hr/>
