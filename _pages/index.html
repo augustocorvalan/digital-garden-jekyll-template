@@ -10,6 +10,34 @@ permalink: /
 </div>
 
 {% comment %} created_at mixes years (2026) and dates (2025-07-01); sorting them as text keeps newest first. {% endcomment %}
+<h2 id="books" class="text-5xl mt-18 uppercase border-solid border-0 border-l-4 border-red-500 pl-4">Books</h2>
+<div class="grid grid-cols-1 gap-4 lg:grid-cols-3 lg:gap-8">
+{% assign sorted_groups = site.pages | where_exp: "p", "p.show_home == true" | group_by_exp: "p", "p.created_at | append: ''" | sort: 'name' | reverse %}
+{% for group in sorted_groups %}{% for page in group.items %}
+    {% if page.path contains 'books' and page.show_home == true %}
+      {% include home-card.html 
+          url=page.url 
+          title=page.title 
+          image_url=page.thumbnail
+          description=page.description 
+          date=page.created_at
+      %}
+    {% endif %}
+{% endfor %}{% endfor %}
+</div>
+
+<h2 id="editor" class="text-5xl mt-18 uppercase border-solid border-0 border-l-4 border-red-500 pl-4">Editor</h2>
+<div class="grid grid-cols-1 gap-4 lg:grid-cols-3 lg:gap-8">
+{% for project in site.data.home_editor %}
+    {% include home-card.html 
+        url=project.link 
+        title=project.title 
+        image_url=project.image_url 
+        date=project.date
+    %}
+{% endfor %}
+</div>
+
 <h2 id="objects" class="text-5xl mt-18 uppercase border-solid border-0 border-l-4 border-red-500 pl-4">Objects</h2>
 <div class="grid grid-cols-1 gap-4 lg:grid-cols-3 lg:gap-8">
 {% assign sorted_groups = site.pages | where_exp: "p", "p.show_home == true" | group_by_exp: "p", "p.created_at | append: ''" | sort: 'name' | reverse %}
@@ -40,16 +68,4 @@ permalink: /
       %}
     {% endif %}
 {% endfor %}{% endfor %}
-</div>
-
-<h2 id="editor" class="text-5xl mt-18 uppercase border-solid border-0 border-l-4 border-red-500 pl-4">Editor</h2>
-<div class="grid grid-cols-1 gap-4 lg:grid-cols-3 lg:gap-8">
-{% for project in site.data.home_editor %}
-    {% include home-card.html 
-        url=project.link 
-        title=project.title 
-        image_url=project.image_url 
-        date=project.date
-    %}
-{% endfor %}
 </div>
