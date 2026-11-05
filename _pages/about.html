@@ -26,7 +26,7 @@ Agustin Rosa is an artist, writer and editor from Rosario, Argentina. His work e
     <h2 class="text-xl font-bold mt-6 mb-2 border-b border-gray-300 pb-1">Curation</h2>
     <ul class="list-none pl-0">
         {%- for item in site.data.cv.curation %}
-        <li class="mb-2">{{ item.year }} - {{ item.title }}, {{ item.venue }}, {{ item.location }}</li>
+        <li class="mb-2">{{ item.year }} - {% if item.page %}<a class="internal-link" href="{{ item.page }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}, {% if item.venue_page %}<a class="internal-link" href="{{ item.venue_page }}">{{ item.venue }}</a>{% else %}{{ item.venue }}{% endif %}, {{ item.location }}</li>
         {%- endfor %}
     </ul>
 

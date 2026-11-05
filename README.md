@@ -37,6 +37,7 @@ Then open http://localhost:4000. jekyll-postcss starts a small Node server that 
 | Books (the author's own books) | `_pages/books/<slug>.md` | `project` |
 | Publication / magazine issue pages | `_pages/writings/<slug>.md` | `exhibit` |
 | Exhibitions | `_pages/exhibitions/<slug>.md` | `exhibit` |
+| Curated shows (Sleepwalker Collective) | `_pages/curation/<slug>.md` | `exhibit` (shows), `project` (the central `sleepwalker-collective` page) |
 | CV (about page) | `_data/cv/*.csv` | rendered by `_pages/about.html` |
 | Home page "Editor" cards | `_data/home_editor.csv` | rendered by `_pages/index.html` |
 | Footer contact links | `_data/contact.csv` | `_includes/footer.html` |
@@ -75,7 +76,7 @@ Each folder has a `_template.md` describing the front matter.
     Artist statement / description.
     ```
 
-3. The home page shows pages with `show_home: true`, newest `created_at` first, grouped by folder. Sections appear in this order: Books, Editor, Objects, Writings (Editor cards come from `_data/home_editor.csv`).
+3. The home page shows pages with `show_home: true`, newest `created_at` first, grouped by folder. Sections appear in this order: Books, Editor, Curation, Objects, Writings (Editor cards come from `_data/home_editor.csv`; Curation cards come from the `show_home: true` pages in `_pages/curation/`).
 
 ## Adding a publication or exhibition
 
@@ -94,9 +95,17 @@ That link is what makes the publication/exhibition appear in the work page's sid
 
 Then add a row to the matching CV file.
 
+## Adding a Sleepwalker show
+
+Each show Sleepwalker Collective presents is an `exhibit` page in `_pages/curation/`, linked to the central page `_pages/curation/sleepwalker-collective.md` through `gallery_url: /sleepwalker-collective` (the central page's sidebar then lists the show automatically).
+
+1. Make the images as in "Adding a work" (`<slug>-01.jpg`… and an 800×1067 `<slug>-thumbnail.jpg`).
+2. Copy the front matter from `_pages/curation/_template.md`. Use the opening date for `created_at` (e.g. `2025-07-19`); the home card shows only the year and the dates sort the cards.
+3. Add the show to the "Shows" list in `sleepwalker-collective.md`, and a row to `_data/cv/curation.csv` (`page` links the show, `venue_page` links the venue).
+
 ## Updating the CV
 
-Edit the CSVs in `_data/cv/` — `exhibitions`, `publications`, `curation`, `editor`, `awards`, `residencies`. Rows render in file order, so keep newest first. Fill `page` with an internal path (e.g. `/pulp`) to link the entry; leave it blank for plain text. In `exhibitions.csv`, `hidden=true` keeps a row in the record without showing it.
+Edit the CSVs in `_data/cv/` — `exhibitions`, `publications`, `curation`, `editor`, `awards`, `residencies`. Rows render in file order, so keep newest first. Fill `page` with an internal path (e.g. `/pulp`) to link the entry; leave it blank for plain text. `curation.csv` also takes `venue_page` to link the venue. In `exhibitions.csv`, `hidden=true` keeps a row in the record without showing it.
 
 ## Backlog
 
