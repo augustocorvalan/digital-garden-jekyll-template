@@ -16,15 +16,15 @@ images:
     - /assets/images/vessels/vessels-04.jpg
 ---
 
-*Vessels: a Slow Quiet Moving Memory* was a pop-up group exhibition and publication launch by the MICA Studio Art MFA Class of 2025, presented at <a class="internal-link" href="/sleepwalker-collective">Sleepwalker Collective</a>. The artists reimagined their thesis projects for the intimate space of the gallery.
+*Vessels: a Slow Quiet Moving Memory* was a pop-up group show and publication launch for the MICA Studio Art MFA Class of 2025, held at <a class="internal-link" href="/sleepwalker-collective">Sleepwalker Collective</a>. The artists reworked their thesis projects for our small gallery.
 
-The show was open to the public July 19 and 20, 1–5pm, and by appointment July 21–25, with a reception and publication launch on July 24.
+It was open July 19 and 20 from 1 to 5pm, and by appointment July 21 through 25. We held a reception and publication launch on July 24.
 
 <hr/>
-<h3 class="uppercase">Exhibiting artists</h3>
+<h3 class="uppercase">Artists</h3>
 <p><a href="https://annikamarthinuss.com/">Annika Marthinuss</a></p>
 <p><a href="https://www.arieloakley.com/">Ariel Oakley</a></p>
-<p><a href="https://www.benjistiles.com/">Benji Stiles</a></p>
+<p>Benji Stiles</p>
 <p><a href="https://www.blairsimmons.com">Blair Simmons</a></p>
 <p><a href="https://www.katiemurphy.art/">Katie Murphy</a></p>
 <p><a href="https://www.melissasutherlandart.com/">Melissa Sutherland Moss</a></p>

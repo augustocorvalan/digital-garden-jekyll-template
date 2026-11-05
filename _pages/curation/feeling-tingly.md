@@ -14,11 +14,8 @@ images:
     - /assets/images/feeling-tingly/feeling-tingly-02.jpg
     - /assets/images/feeling-tingly/feeling-tingly-03.jpg
     - /assets/images/feeling-tingly/feeling-tingly-04.jpg
-    - /assets/images/feeling-tingly/feeling-tingly-05.jpg
 ---
 
-*Feeling Tingly?* was a body sound experience by Rachel Stein, one of the first performances presented by <a class="internal-link" href="/sleepwalker-collective">Sleepwalker Collective</a>.
+*Feeling Tingly?* was a body sound experience by Rachel Stein, one of the first performances we put on at <a class="internal-link" href="/sleepwalker-collective">Sleepwalker Collective</a>. It took its cue from ASMR (autonomous sensory meridian response). Visitors went into a "sensory room" and were invited to use sight, sound and touch to get to a state of sensory bliss, and to think of their bodies as connected to both the natural and the synthetic.
 
-Inspired by the internet phenomenon of ASMR (Autonomous Sensory Meridian Response), the work was an invitation to curiosity and pleasure. Participants entered a "sensory room" and were encouraged to engage multiple modalities through visual, sound and touch to induce sensory bliss, offering new ways of reframing our bodies as interconnected with both the natural and the synthetic.
-
-Rachel Stein is an artist and educator based in Baltimore, Maryland. Through a sustainability framework, Stein's art practice deals with human impact on the natural environment.
+Rachel Stein is an artist and educator in Baltimore. Stein's practice deals with human impact on the natural environment, through a sustainability framework.

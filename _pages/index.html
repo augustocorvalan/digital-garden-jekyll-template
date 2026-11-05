@@ -39,7 +39,7 @@ permalink: /
 </div>
 
 <h2 id="curation" class="text-5xl mt-18 uppercase border-solid border-0 border-l-4 border-red-500 pl-4">Curation</h2>
-<p class="my-4 text-lg text-gray-700">Shows at <a class="internal-link" href="/sleepwalker-collective">Sleepwalker Collective</a>, an artist-run space in Baltimore.</p>
+<p class="my-4 text-lg text-gray-700">Shows I've curated at <a class="internal-link" href="/sleepwalker-collective">Sleepwalker Collective</a>, the artist-run space in Baltimore I run with Najee H.F.</p>
 <div class="grid grid-cols-1 gap-4 lg:grid-cols-3 lg:gap-8">
 {% assign sorted_groups = site.pages | where_exp: "p", "p.show_home == true" | group_by_exp: "p", "p.created_at | append: ''" | sort: 'name' | reverse %}
 {% for group in sorted_groups %}{% for page in group.items %}

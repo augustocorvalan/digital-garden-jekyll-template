@@ -97,11 +97,13 @@ Then add a row to the matching CV file.
 
 ## Adding a Sleepwalker show
 
-Each show Sleepwalker Collective presents is an `exhibit` page in `_pages/curation/`, linked to the central page `_pages/curation/sleepwalker-collective.md` through `gallery_url: /sleepwalker-collective` (the central page's sidebar then lists the show automatically).
+Each show Sleepwalker Collective presents is an `exhibit` page in `_pages/curation/`, linked to the central page `_pages/curation/sleepwalker-collective.md` through `gallery_url: /sleepwalker-collective`. The central page lists its shows in its body, so add each new show there by hand.
 
 1. Make the images as in "Adding a work" (`<slug>-01.jpg`… and an 800×1067 `<slug>-thumbnail.jpg`).
 2. Copy the front matter from `_pages/curation/_template.md`. Use the opening date for `created_at` (e.g. `2025-07-19`); the home card shows only the year and the dates sort the cards.
 3. Add the show to the "Shows" list in `sleepwalker-collective.md`, and a row to `_data/cv/curation.csv` (`page` links the show, `venue_page` links the venue).
+
+`offsite01.md` is in `_pages/curation/` too. `project.html` counts curation pages as exhibitions in a work page's sidebar, which is how Mutantechitecture IV still lists Offsite_01.
 
 ## Updating the CV
 

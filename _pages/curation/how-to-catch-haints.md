@@ -18,4 +18,4 @@ images:
     - /assets/images/how-to-catch-haints/how-to-catch-haints-06.jpg
 ---
 
-*To Catch a Haint…* was a showcase of the work of Najee H.F., a Baltimore-based artist and founding member of <a class="internal-link" href="/sleepwalker-collective">Sleepwalker Collective</a>. It was the first show in the collective's own gallery space, after operating as a nomadic art collective, and the opening reception on January 18, 2025 doubled as a gallery baby shower.
+*To Catch a Haint…* was a show of work by Najee H.F., an artist based in Baltimore and one of the two founders of <a class="internal-link" href="/sleepwalker-collective">Sleepwalker Collective</a>. It was the first show in our new gallery. We had been a nomadic collective until then, so the opening on January 18, 2025 was also a bit of a gallery baby shower.
