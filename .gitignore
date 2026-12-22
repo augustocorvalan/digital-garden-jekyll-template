@@ -15,3 +15,11 @@ _includes/notes_graph.json
 .obsidian/
 node_modules/
 *.DS_Store
+
+# Private drafts for UFA / ELC5 submission (not site content)
+_pages/experiments/01_UFA_analysis.md
+_pages/experiments/02_ELC5_guidelines_analysis.md
+_pages/experiments/03_UFA_ELC5_submission.md
+_pages/experiments/ELO-submission-guide.md
+_pages/experiments/UFA_ELC5_Final_Version
+_pages/experiments/UFA_ELC5_Summary_Versions.md
